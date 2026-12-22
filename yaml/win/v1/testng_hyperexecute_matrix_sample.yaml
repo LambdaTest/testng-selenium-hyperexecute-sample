@@ -27,4 +27,4 @@ parallelism: 1
 retryOnFailure: true
 maxRetries: 1
 
-jobLabel: [selenium-testng, win, matrix]
+jobLabel: [selenium-testng, win, v1, matrix]

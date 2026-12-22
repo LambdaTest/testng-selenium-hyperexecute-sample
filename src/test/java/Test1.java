@@ -41,7 +41,7 @@ public class Test1 {
     ExtentReports extent = new ExtentReports();
 
     // String testURL = "https://todomvc.com/examples/react/#/";
-    String testURL = "https://ltqa-frontend.lambdatestinternal.com/sample-todo-app/";
+    String testURL = "https://www.testmuai.com/selenium-playground/todo-app/";
     String testURLTitle = "Sample page - lambdatest.com";
 
     @BeforeMethod
@@ -135,9 +135,9 @@ public class Test1 {
             driver.findElement(By.xpath(xpath)).click();
             Thread.sleep(500);
             test1.log(Status.PASS, "Item No. " + i + " marked completed");
-            By remainingItem = By.cssSelector("[data-testid='remaining-count']");
+            By remainingItem = By.xpath("//span[contains(normalize-space(.),'tasks remaining')]");
             String actualText = driver.findElement(remainingItem).getText();
-            String expectedText = remaining + " of " + totalCount + " remaining";
+            String expectedText = remaining + " of " + totalCount + " tasks remaining";
 
             if (!actualText.toLowerCase().contains(expectedText.toLowerCase())) {
                 test1.log(Status.FAIL, "Wrong Text Description");
@@ -192,9 +192,9 @@ public class Test1 {
             driver.findElement(By.xpath(xpath)).click();
             Thread.sleep(500);
             test2.log(Status.PASS, "Item No. " + i + " marked completed");
-            By remainingItem = By.cssSelector("[data-testid='remaining-count']");
+            By remainingItem = By.xpath("//span[contains(normalize-space(.),'tasks remaining')]");
             String actualText = driver.findElement(remainingItem).getText();
-            String expectedText = remaining + " of " + totalCount + " remaining";
+            String expectedText = remaining + " of " + totalCount + " tasks remaining";
 
             if (!actualText.toLowerCase().contains(expectedText.toLowerCase())) {
                 test2.log(Status.FAIL, "Wrong Text Description");
