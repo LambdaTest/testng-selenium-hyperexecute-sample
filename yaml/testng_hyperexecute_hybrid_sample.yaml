@@ -44,8 +44,8 @@ macTestRunnerCommand: mvn test -Dplatname=mac -Dmaven.repo.local=./.m2 dependenc
 retryOnFailure: true
 maxRetries: 1
 
-post:
-  - cat yaml/testng_hyperexecute_hybrid_sample.yaml
+# post:
+#   - cat yaml/testng_hyperexecute_hybrid_sample.yaml
 
 mergeArtifacts: true
 uploadArtefacts:
